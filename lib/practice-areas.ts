@@ -9,8 +9,8 @@ export const practiceAreas = [
     ],
     "id": "societario",
     "label": "Planejamento societário",
-    "image": "/assets/images/reuniao.webp",
-    "alt": "Sala de reuniões com mesa e cadeiras",
+    "image": "/assets/images/sociedade.webp",
+    "alt": "Profissionais reunidos para discutir decisões de uma empresa",
     "category": "Empresarial"
   },
   {
@@ -23,8 +23,8 @@ export const practiceAreas = [
     ],
     "id": "empresarial",
     "label": "Consultoria empresarial",
-    "image": "/assets/images/contratos.webp",
-    "alt": "Análise de documentos em uma mesa de trabalho",
+    "image": "/assets/images/assessoria.webp",
+    "alt": "Análise de documentos e planejamento em uma reunião de trabalho",
     "category": "Empresarial"
   },
   {
@@ -37,8 +37,8 @@ export const practiceAreas = [
     ],
     "id": "tributario",
     "label": "Consultoria tributária",
-    "image": "/assets/images/tributario.webp",
-    "alt": "Análise de informações financeiras",
+    "image": "/assets/images/financas.webp",
+    "alt": "Documentação financeira e calculadora sobre uma mesa",
     "category": "Empresarial"
   },
   {
@@ -51,8 +51,8 @@ export const practiceAreas = [
     ],
     "id": "trabalhista",
     "label": "Defesa trabalhista",
-    "image": "/assets/images/trabalhista.webp",
-    "alt": "Ambiente de trabalho compartilhado",
+    "image": "/assets/images/defesa.webp",
+    "alt": "Escultura da Justiça com balança",
     "category": "Trabalhista"
   },
   {
@@ -65,8 +65,8 @@ export const practiceAreas = [
     ],
     "id": "multas",
     "label": "Multas de trânsito",
-    "image": "/assets/images/transito.webp",
-    "alt": "Interior de um automóvel",
+    "image": "/assets/images/trafego.webp",
+    "alt": "Trânsito em uma avenida urbana",
     "category": "Trânsito"
   },
   {
@@ -79,8 +79,8 @@ export const practiceAreas = [
     ],
     "id": "cnh",
     "label": "Suspensão e cassação da CNH",
-    "image": "/assets/images/transito.webp",
-    "alt": "Motorista ao volante de um automóvel",
+    "image": "/assets/images/direcao.webp",
+    "alt": "Automóvel em circulação em uma via",
     "category": "Trânsito"
   }
 ] as const;

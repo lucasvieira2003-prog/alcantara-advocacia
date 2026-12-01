@@ -1,6 +1,6 @@
 # Alcântara Advocacia
 
-Site institucional com identidade verde, dourado e papel. Hero com fotografia ilustrativa de arquitetura; carrossel de seis áreas de atuação adaptado da referência fornecida, com seletor vertical animado e cartões fotográficos sobrepostos.
+Site institucional com identidade verde, dourado e papel. Hero com retrato original de Frederico Alcântara; carrossel de seis áreas de atuação adaptado da referência fornecida, com seletor vertical animado e cartões fotográficos sobrepostos.
 
 ## Desenvolvimento e publicação
 
@@ -36,7 +36,7 @@ O diretório `components/ui` mantém os componentes reutilizáveis no caminho es
 
 Clique nas áreas, use os controles anterior/próximo ou deslize a imagem horizontalmente em uma tela de toque. No teclado, as setas mudam a seleção; Home/End vão ao primeiro/último item. A rotação de sete segundos pausa com foco, ponteiro, interação manual, aba oculta ou seção fora da tela. Respeita a preferência por movimento reduzido. Há controle explícito de reprodução e os painéis inativos ficam fora da navegação assistiva. O conteúdo completo permanece no HTML quando JavaScript não carrega.
 
-As fotografias são modelos ilustrativos, sem representar o advogado ou o escritório. Para substituir a hero, troque `assets/images/arquitetura.webp`; para as áreas, edite os caminhos em `lib/practice-areas.ts`.
+A hero usa a fotografia original enviada pelo cliente; as seis fotos do carrossel são ilustrativas, com temas distintos por área. Para substituir a hero, troque `assets/images/frederico-hero.webp`; para as áreas, edite os caminhos em `lib/practice-areas.ts`.
 
 ## Verificação desta revisão
 

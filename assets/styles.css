@@ -11,3 +11,8 @@
 @media(max-width:380px){.wrap{width:calc(100% - 32px)}.brand-name{font-size:.575rem}.brand-mark{font-size:1.8rem}.brand{gap:9px}.menu-toggle{font-size:.75rem;padding:8px 10px;gap:8px}.hero h1{font-size:3.6rem}.hero-actions{align-items:flex-start;flex-direction:column;gap:12px}.hero-actions .button{width:100%}.hero-photo-frame{height:260px}.hero-photo figcaption{display:block}.hero-photo figcaption span{display:block}.hero-photo figcaption span:last-child{margin-top:3px}.feature-selector{padding-inline:17px}.feature-chip{font-size:.8125rem;padding-inline:14px;gap:10px}.feature-stage{padding-inline:29px}.feature-deck{height:445px}.feature-card-copy{padding:20px}.feature-card h3{font-size:1.65rem}.feature-card p{font-size:.8125rem}.feature-category{left:20px;top:20px}.feature-detail{padding-inline:21px}.about-facts{gap:25px}.footer-top{flex-direction:column;gap:18px}.about-photo img{height:290px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 @media(max-width:380px){.autoplay-toggle{min-width:44px;justify-content:center;padding:8px}.autoplay-toggle span{display:none}}
+
+/* Original portrait: natural color and a face-safe crop at every breakpoint. */
+.hero-photo img{object-position:50% 25%;filter:none}.hero-photo-frame:after{background:linear-gradient(180deg,transparent 70%,#132a2312)}
+@media(max-width:760px){.hero-photo-frame{height:auto;aspect-ratio:4/4.3;min-height:0}.hero-photo img{height:100%;position:absolute;inset:0;object-position:50% 15%}}
+.feature-card>img{filter:saturate(.8)}
