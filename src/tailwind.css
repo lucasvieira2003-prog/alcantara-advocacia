@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@source "../components";
+@source "../lib";
+@theme {
+  --color-background: #f3f0e9;
+  --color-foreground: #1b2924;
+  --color-primary: #b59b6a;
+  --color-border: #d4d5cb;
+}
