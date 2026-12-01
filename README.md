@@ -12,7 +12,9 @@ npm run typecheck
 npm run build
 ```
 
-Cloudflare Pages: branch `main`, comando `npm run build`, saída `dist`, raiz do repositório. As configurações de produção continuam as mesmas. O HTML fonte precisa do build para gerar o carrossel; publique `dist/`.
+A configuração atual do Cloudflare Pages publica a raiz da branch `main`. Por compatibilidade, os arquivos gerados `assets/carousel.js` e `assets/carousel.css` são versionados. Rode o build e inclua os arquivos gerados e o `index.html` atualizado em cada alteração do componente.
+
+Também é possível usar comando `npm run build` e saída `dist` no Cloudflare. O build gera a mesma página na raiz e em `dist/`, com URLs de CSS/JS versionados pelo conteúdo. Nenhuma mudança no painel é necessária para esta revisão.
 
 ## Estrutura
 
