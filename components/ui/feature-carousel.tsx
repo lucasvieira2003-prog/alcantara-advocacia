@@ -60,6 +60,7 @@ export default function FeatureCarousel() {
     onFocusCapture={() => setFocused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}>
     <div className="feature-selector">
       <p className="selector-label">Conheça cada área</p>
+      <label className="mobile-area-picker"><span>Área de atuação</span><select value={index} onChange={event => select(Number(event.target.value))}>{practiceAreas.map((area, i) => <option key={area.id} value={i}>{area.label}</option>)}</select></label>
       <div className="feature-reel" role="tablist" aria-label="Selecione uma área de atuação" aria-orientation="vertical" onKeyDown={keyboard}>
         {practiceAreas.map((feature, i) => {
           const distance = wrap(i - index + 3) - 3;
